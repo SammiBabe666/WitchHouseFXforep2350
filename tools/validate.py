@@ -18,9 +18,9 @@ RANGES = {  # effect -> {param: (min, max)}  (from teenage.engineering/guides/ep
 ONCE = {"DELAY", "HARMONY", "REVERB", "SSB"}
 PLAYMODES = {"oneshot", "hold", "startstop"}
 SHAPES = {"sine", "square", "sawtooth", "random"}
-FEEDBACK_CAP = 0.9  # our own safety rule for DELAY echo
+FEEDBACK_CAP = 0.9  # safety guideline (not a hardware limit): warn above this
 
-errors, notes = [], []
+errors, notes, warnings = [], [], []
 path = sys.argv[1]
 d = json.load(open(path))  # strict JSON parse
 pack = os.path.dirname(path)
@@ -103,8 +103,10 @@ for p in d["presets"]:
             top = e.get("echo", 0) + sum(max(0, p[m]["depth"]) for m in ("handle", "shake", "lfo")
                                          if p.get(m) and p[m]["row"] == i and p[m]["param"] == "echo")
             if top > FEEDBACK_CAP:
-                errors.append(f"{tag}: delay echo can reach {top:.2f} (> {FEEDBACK_CAP})")
+                warnings.append(f"{tag}: delay echo can reach {top:.2f} (> {FEEDBACK_CAP}), legal but may self-oscillate")
 
 print("\n".join(notes))
+if warnings:
+    print("\nWARNINGS:\n" + "\n".join(warnings))
 print("\nERRORS:\n" + "\n".join(errors) if errors else "\nVALID: 0 errors")
 sys.exit(1 if errors else 0)
