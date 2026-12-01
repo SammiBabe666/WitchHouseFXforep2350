@@ -1,35 +1,131 @@
-# WITCH HOUSE FX VOL. I
-### EP–2350 FX‑MIC custom pack
+# Vol. I: Witch House
 
-The first pack: pitched‑down demons, cavernous ghosts, cursed radio and a metallic choir.
+*Chopped-and-screwed demons, cavernous ghosts, cursed radio, a metallic choir.* The first pack: pitched-down demons, cavernous ghosts, cursed radio and a metallic choir.
 
-## Install
+Four effects (orange button) and four samples (white button). Install it on its own; see the [main README](../README.md#install-a-pack).
 
-1. Connect the EP–2350 to your computer over USB‑C. The **fx-mic** disk appears.
-2. Copy `config.json`, `1.wav`, `2.wav`, `3.wav` and `4.wav` from this folder to the root of the disk.
-3. Eject the disk. The mic reloads with the pack.
+## At a glance
 
-## Orange button: effects
-
-| Slot | Effect | Chain | Handle | Shake | LFO |
+| Slot | Preset | At rest | Handle (push) | Shake | LFO |
 |---|---|---|---|---|---|
-| 0 | **Dragged Demon** | `HARMONY` → `DIST` → `LOWPASS` | Drags the pitch down from 0.75 to 0.5 (an octave below) | Distortion burst (amount 16 → 36) | – |
-| 1 | **Cavernous Ghost** | `HIGHPASS` → `REVERB` → `DELAY` | Delay feedback swells from 0.5 to 0.95 for near‑endless washes | Floods the reverb | – |
-| 2 | **Haunted Radio** | `HIGHPASS` → `LOWPASS` → `RING` → `DIST` | Sweeps the ring‑mod frequency like a radio dial (420 → 1920 Hz) | Burst of static | Random lowpass dropouts |
-| 3 | **Spectral Choir** | `HARMONY` → `SPRING` → `REVERB` | Glides the harmony from a fifth up to an octave | Splashes the spring | – |
+| 1 | **Dragged Demon** | A fourth-down demon voice, gritty and dark | Pitch drags down to a full octave below | Distortion burst | — |
+| 2 | **Cavernous Ghost** | Huge reverb into dark echoes | Echo feedback swells toward near-endless washes | Reverb floods | — |
+| 3 | **Haunted Radio** | Narrow, crunchy radio voice | Ring mod sweeps like a radio dial | Burst of static | Random lowpass dropouts |
+| 4 | **Spectral Choir** | A fifth-up choir with metallic spring shimmer | Harmony glides from a fifth up to an octave | Spring splashes | — |
 
-## White button: samples
+## Presets
 
-| Slot | Sample | Mode | |
-|---|---|---|---|
-| 1 | **Screwed whisper** | `oneshot` | A real whisper slowed to 0.7× with an octave‑down double and a reverse‑reverb swell |
-| 2 | **Anvil** | `oneshot` | A metallic clang with crunch and a dark tail, good for drops |
-| 3 | **Reese stab** | `hold` | A detuned C‑minor hoover chord that plays only while you hold the grey button, so you can chop it |
-| 4 | **Bell toll** | `oneshot` | A high E bell with a slightly wrong minor third |
+### Slot 1: Dragged Demon
+`HARMONY → DIST → LOWPASS → SAMPLE` (samples play dry)
 
-All four are mono 16‑bit, at 22.05 kHz except the bell (32 kHz). They take about 767 KB in total.
+A voice dragged down into a demon: a harmony a fourth below, heavy grit and a dark lowpass, with very little of your dry voice left.
+
+- **Handle:** HARMONY pitch goes from 0.75 to 0.5. Pitch drags down to a full octave below.
+- **Shake:** DIST amount goes from 16 to 36. Distortion burst.
+- **No LFO.** The handle and shake carry the movement.
+- **Use it for:** growled spoken word, villain lines, screwed hooks.
+
+<details><summary>All parameter values</summary>
+
+| Row | Effect | Settings |
+|---|---|---|
+| 0 | `HARMONY` | pitch 0.75, dry-level 0.1 |
+| 1 | `DIST` | amount 16, lowpass-cutoff 0.5, highpass-cutoff 0.05, mix 0.7 |
+| 2 | `LOWPASS` | cutoff 0.45 |
+| 3 | `SAMPLE` | (defaults) |
+
+</details>
+
+### Slot 2: Cavernous Ghost
+`HIGHPASS → REVERB → DELAY → SAMPLE` (samples play dry)
+
+A long reverb feeding a dark, cross-fed feedback delay. Every word becomes a ghost wandering the cave.
+
+- **Handle:** DELAY echo goes from 0.5 to 0.95. Echo feedback swells toward near-endless washes.
+- **Shake:** REVERB wet-level goes from 0.8 to 1. Reverb floods.
+- **No LFO.** The handle and shake carry the movement.
+- **Use it for:** single words left to ring, ambient intros, transitions. **Runs hot:** at full handle the feedback reaches 0.95, close to self-oscillation.
+
+<details><summary>All parameter values</summary>
+
+| Row | Effect | Settings |
+|---|---|---|
+| 0 | `HIGHPASS` | cutoff 0.1 |
+| 1 | `REVERB` | dry-level 0.6, wet-level 0.8, time 0.95 |
+| 2 | `DELAY` | time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.5, cross-feed 0.5, balance 0.5 |
+| 3 | `SAMPLE` | (defaults) |
+
+</details>
+
+### Slot 3: Haunted Radio
+`HIGHPASS → LOWPASS → RING → DIST → SAMPLE` (samples play dry)
+
+A narrow radio band with a faint ring mod and crunch. Random dropouts make the signal flicker like a cursed broadcast.
+
+- **Handle:** RING frequency goes from 420 to 1920. Ring mod sweeps like a radio dial.
+- **Shake:** DIST mix goes from 0.5 to 1. Burst of static.
+- **LFO:** random (speed 2) moves LOWPASS cutoff ±0.15, from 0.4 to 0.7. Random lowpass dropouts.
+- **Use it for:** horror interludes, distant announcements, voices from the other side.
+
+<details><summary>All parameter values</summary>
+
+| Row | Effect | Settings |
+|---|---|---|
+| 0 | `HIGHPASS` | cutoff 0.35 |
+| 1 | `LOWPASS` | cutoff 0.55 |
+| 2 | `RING` | frequency 420, mix 0.2 |
+| 3 | `DIST` | amount 12, lowpass-cutoff 0.6, highpass-cutoff 0.3, mix 0.5 |
+| 4 | `SAMPLE` | (defaults) |
+
+</details>
+
+### Slot 4: Spectral Choir
+`HARMONY → SPRING → REVERB → SAMPLE` (samples play dry)
+
+A harmony a fifth above you through a metallic spring and a soft reverb: a cold, glassy choir.
+
+- **Handle:** HARMONY pitch goes from 1.5 to 2. Harmony glides from a fifth up to an octave.
+- **Shake:** SPRING spring-mix goes from 0.6 to 1. Spring splashes.
+- **No LFO.** The handle and shake carry the movement.
+- **Use it for:** sung lines, long vowels, hooks.
+
+<details><summary>All parameter values</summary>
+
+| Row | Effect | Settings |
+|---|---|---|
+| 0 | `HARMONY` | pitch 1.5, dry-level 0.7 |
+| 1 | `SPRING` | spring-mix 0.6, highpass-cutoff 0.2 |
+| 2 | `REVERB` | dry-level 0.8, wet-level 0.5, time 0.7 |
+| 3 | `SAMPLE` | (defaults) |
+
+</details>
+
+## What the samples play (white button)
+
+Press the **white button** to pick a sample, then the **grey button** to play it.
+
+- **oneshot:** plays once, all the way through.
+- **hold:** plays while you hold the grey button.
+- **startstop:** press once to start it looping, press again to stop.
+
+All four are mono 16-bit, at 22.05 kHz except the bell (32 kHz). The four total **767 KB**, under the ~1 MB limit.
+
+| Slot | File | Sound | What it is | Length | Mode |
+|---|---|---|---|---|---|
+| 1 | `1.wav` | **Screwed Whisper** | A real whisper slowed to 0.7× with an octave-down double and a reverse-reverb swell. | 4.0 s | oneshot |
+| 2 | `2.wav` | **Anvil** | A metallic clang with crunch and a dark tail, good for drops. | 3.2 s | oneshot |
+| 3 | `3.wav` | **Reese Stab** | A detuned C-minor hoover chord that plays only while you hold the grey button, so you can chop it. | 1.9 s | hold |
+| 4 | `4.wav` | **Bell Toll** | A high E bell with a slightly wrong minor third. | 6.0 s | oneshot |
 
 ## Notes
 
-- **The samples play dry.** In this pack `SAMPLE` is the last row of every chain, so the samples are not processed by the effects. To run them through an effect, move `{ "effect": "SAMPLE" }` to the top of that preset's `list`.
-- **Cavernous Ghost can run hot.** With the handle fully pushed, its delay feedback reaches 0.95, which is close to self‑oscillation. If it gets out of hand, lower the handle `depth` from `0.45` to `0.35`.
+- **The samples play dry.** `SAMPLE` is the last row of every chain, so the effects don't process them. To run them through an effect, move `{ "effect": "SAMPLE" }` to the top of that preset's `list` and add 1 to its `row` numbers.
+- **Cavernous Ghost can run hot.** With the handle fully pushed, delay feedback reaches 0.95, close to self-oscillation. If it gets out of hand, lower the handle `depth` from `0.45` to `0.35`.
+
+## Install
+
+1. Connect the FX-MIC to your computer with USB-C while it's on. A disk called **fx-mic** appears.
+2. Copy `config.json`, `1.wav`, `2.wav`, `3.wav` and `4.wav` from this folder to the **root** of the disk.
+3. Eject the disk. The mic restarts with the pack loaded.
+
+Check edits first with `python3 tools/validate.py vol-1-witch-house/config.json` from the repo root.
