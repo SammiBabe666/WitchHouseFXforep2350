@@ -1,0 +1,50 @@
+{
+  "pos": 0,
+  "name": "black sacrament",
+  "comment": "a second voice under yours, slightly un-tuned so it never quite sounds human. handle sinks it to an octave below, shake = distortion burst, lfo = slow random drift of the inharmonic shift",
+  "list": [
+    {
+      "effect": "HARMONY",
+      "pitch": 0.84,
+      "dry-level": 0.35
+    },
+    {
+      "effect": "SSB",
+      "frequency": -18.0
+    },
+    {
+      "effect": "EQUALISER",
+      "CUTOFF": 0.25,
+      "Q": 0.6,
+      "GAIN": 0.35
+    },
+    {
+      "effect": "DIST",
+      "amount": 8.0,
+      "lowpass-cutoff": 0.55,
+      "highpass-cutoff": 0.03,
+      "mix": 0.45
+    },
+    {
+      "effect": "SAMPLE"
+    }
+  ],
+  "handle": {
+    "row": 0,
+    "param": "pitch",
+    "depth": -0.34
+  },
+  "shake": {
+    "row": 3,
+    "param": "amount",
+    "depth": 26.0
+  },
+  "lfo": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 12.0,
+    "shape": "random",
+    "speed": 0.5,
+    "phase": 0
+  }
+}

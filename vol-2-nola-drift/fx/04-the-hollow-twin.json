@@ -1,0 +1,54 @@
+{
+  "pos": 3,
+  "name": "the hollow twin",
+  "comment": "a near-unison double that drifts against you, offset in space by a short cross-fed delay. handle walks the twin up through dissonant intervals to a fifth, shake = sudden spectral shift of both voices",
+  "list": [
+    {
+      "effect": "HARMONY",
+      "pitch": 0.985,
+      "dry-level": 0.8
+    },
+    {
+      "effect": "SSB",
+      "frequency": 0.0
+    },
+    {
+      "effect": "DELAY",
+      "time": 0.15,
+      "lowpass-cutoff": 0.6,
+      "highpass-cutoff": 0.15,
+      "wet-level": 0.45,
+      "dry-level": 1.0,
+      "echo": 0.2,
+      "cross-feed": 0.7,
+      "balance": 0.5
+    },
+    {
+      "effect": "REVERB",
+      "dry-level": 0.9,
+      "wet-level": 0.35,
+      "time": 0.6
+    },
+    {
+      "effect": "SAMPLE"
+    }
+  ],
+  "handle": {
+    "row": 0,
+    "param": "pitch",
+    "depth": 0.515
+  },
+  "shake": {
+    "row": 1,
+    "param": "frequency",
+    "depth": 180.0
+  },
+  "lfo": {
+    "row": 0,
+    "param": "pitch",
+    "depth": 0.012,
+    "shape": "sine",
+    "speed": 0.4,
+    "phase": 0
+  }
+}

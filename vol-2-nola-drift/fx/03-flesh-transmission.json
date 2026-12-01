@@ -1,0 +1,50 @@
+{
+  "pos": 2,
+  "name": "flesh transmission",
+  "comment": "mains-hum ring mod chopped by a square lfo like a machine cycling, through a frequency shifter and a honking resonance. handle drags the voice into metallic inharmonic shimmer, shake = signal corruption",
+  "list": [
+    {
+      "effect": "SAMPLE"
+    },
+    {
+      "effect": "RING",
+      "frequency": 60.0,
+      "mix": 0.35
+    },
+    {
+      "effect": "SSB",
+      "frequency": 0.0
+    },
+    {
+      "effect": "EQUALISER",
+      "CUTOFF": 0.5,
+      "Q": 0.8,
+      "GAIN": 0.4
+    },
+    {
+      "effect": "DIST",
+      "amount": 14.0,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.25,
+      "mix": 0.6
+    }
+  ],
+  "handle": {
+    "row": 2,
+    "param": "frequency",
+    "depth": 700.0
+  },
+  "shake": {
+    "row": 4,
+    "param": "amount",
+    "depth": 24.0
+  },
+  "lfo": {
+    "row": 1,
+    "param": "mix",
+    "depth": 0.25,
+    "shape": "square",
+    "speed": 6.0,
+    "phase": 0
+  }
+}

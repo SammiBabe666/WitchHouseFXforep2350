@@ -1,0 +1,36 @@
+{
+  "pos": 0,
+  "name": "dragged demon",
+  "comment": "octave-down harmony + grit + dark lowpass. handle drags pitch further down, shake = distortion burst",
+  "list": [
+    {
+      "effect": "HARMONY",
+      "pitch": 0.75,
+      "dry-level": 0.1
+    },
+    {
+      "effect": "DIST",
+      "amount": 16.0,
+      "lowpass-cutoff": 0.5,
+      "highpass-cutoff": 0.05,
+      "mix": 0.7
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.45
+    },
+    {
+      "effect": "SAMPLE"
+    }
+  ],
+  "handle": {
+    "row": 0,
+    "param": "pitch",
+    "depth": -0.25
+  },
+  "shake": {
+    "row": 1,
+    "param": "amount",
+    "depth": 20.0
+  }
+}
