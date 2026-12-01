@@ -1,5 +1,7 @@
 # EP-2350 FX-MIC: Witch House FX
 
+📖 **[Open the illustrated guide](https://sammibabe666.github.io/WitchHouseFXforep2350/)**: install steps, controls, every preset, and a player for all 8 samples.
+
 A set of original witch house FX and sample packs for the handheld microphone from Teenage Engineering, the **EP-2350 FX-MIC**. Each pack replaces the mic's four orange-button effects and four white-button samples.
 
 | Pack | Vibe | Effects (orange button 1–4) | Samples (white button 1–4) | Size |

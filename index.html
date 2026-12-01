@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>witch house fx · ep–2350 guide</title>
+<meta name="description" content="Two witch house effect + sample packs for the EP-2350 FX-MIC. Original sounds. Free. By Nola Drift.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='7' fill='%23ff5a1f'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f2f2ef;--paper:#fff;--ink:#111;--mute:#77776f;--line:#d7d7d2;--o:#ff5a1f;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;--sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}code{font-family:var(--mono)}
+.top{position:sticky;top:0;z-index:5;background:rgba(242,242,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:18px;padding:12px 28px;font:12px var(--mono);text-transform:lowercase}
+.top .logo{font-weight:700;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--o);display:inline-block}
+.top nav{display:flex;gap:18px;margin-left:auto;flex-wrap:wrap}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--ink)}
+.dl{white-space:nowrap;background:var(--ink);color:#fff!important;padding:7px 12px;border-radius:999px;text-decoration:none}
+.wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;max-width:1240px;margin:0 auto;padding:0 28px}
+aside{position:sticky;top:70px;align-self:start;padding:36px 0;font:12px/2 var(--mono)}
+aside a{display:block;text-decoration:none;color:var(--mute)}aside a:hover{color:var(--ink)}
+aside .h{color:var(--ink);margin-top:14px}aside .n{display:inline-block;width:26px;color:var(--o)}
+main{padding:36px 0 80px;min-width:0}
+.hero{display:grid;grid-template-columns:1fr 220px;gap:40px;align-items:center;padding:30px 0 50px;border-bottom:1px solid var(--line)}
+.eyebrow{font:12px var(--mono);color:var(--mute);text-transform:lowercase;letter-spacing:.02em}
+h1{font-size:64px;line-height:.98;letter-spacing:-.035em;font-weight:600;margin:14px 0 18px;text-transform:lowercase}
+h1 em{font-style:normal;color:var(--o)}
+h2{font-size:40px;letter-spacing:-.03em;font-weight:600;margin:4px 0 10px;text-transform:lowercase;line-height:1.05}
+h3{font-size:21px;letter-spacing:-.015em;font-weight:600;margin:0}
+h4{font:12px var(--mono);color:var(--mute);margin:30px 0 10px;text-transform:lowercase}
+.lead{font-size:18px;max-width:640px;color:#333;margin:0 0 14px}
+.stats{display:flex;gap:28px;margin:26px 0;font:13px var(--mono)}.stats b{display:block;font:600 34px var(--sans);letter-spacing:-.03em}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.button{font:13px var(--mono);text-decoration:none;padding:12px 18px;border-radius:999px;border:1px solid var(--ink)}
+.button.primary{background:var(--o);border-color:var(--o);color:#fff}
+.note{font:12px var(--mono);color:var(--mute);margin-top:18px}
+.device{width:100%;max-width:220px}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.secnum{font:12px var(--mono);color:var(--o)}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.pcard{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.pcard:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.pglyph{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:18px}
+.pglyph.big{width:64px;height:64px;font-size:30px;flex:none}
+.pnum{font:11px var(--mono);color:var(--mute);margin-top:14px}.ptitle{font-weight:600;font-size:18px;letter-spacing:-.01em;line-height:1.2}
+.proom{font:11px var(--mono);color:var(--o);margin:2px 0 10px}
+.pcard ul{list-style:none;padding:0;margin:0;font:12px/1.9 var(--mono);color:#444}.pcard li span{color:var(--mute);margin-right:8px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px 14px 56px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:12px/26px var(--mono);text-align:center}
+.files{font:13px var(--mono);background:#e8e8e4;border-radius:8px;padding:2px 8px}
+.callout{border-left:3px solid var(--o);background:var(--paper);padding:12px 16px;border-radius:0 10px 10px 0;margin:14px 0;font-size:14px}
+.controls{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start;margin-top:22px}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:14px}
+th{font:11px var(--mono);color:var(--mute);text-align:left;font-weight:400;padding:10px 14px;border-bottom:1px solid var(--line);text-transform:lowercase}
+td{padding:10px 14px;border-bottom:1px solid #ecece8;vertical-align:top}tr:last-child td{border-bottom:0}
+td.k{font-family:var(--mono);color:var(--o)}.tablewrap{overflow-x:auto}
+.btn{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:7px;vertical-align:-1px}
+.btn.orange{background:var(--o)}.btn.white{background:#fff;border:1.5px solid #999}.btn.grey{background:#8c8c88}
+.phead{display:flex;gap:22px;align-items:flex-start}.meta{font:12px var(--mono);color:var(--mute);display:flex;gap:18px}
+.presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.preset{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;display:flex;flex-direction:column}
+.preset header{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.slot{font:12px var(--mono);border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 8px}
+.desc{color:#333;margin:4px 0 12px;font-size:14px}
+.chain{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-bottom:12px}
+.chip{font:11px var(--mono);background:var(--ink);color:#fff;border-radius:6px;padding:3px 7px}.arr{color:var(--mute);font-size:11px}
+dl{display:grid;grid-template-columns:82px 1fr;gap:6px 10px;margin:0 0 14px;font-size:14px}
+dt{font:11px/1.9 var(--mono);color:var(--mute)}dd{margin:0}dd code{display:block;font-size:11px;color:var(--o);margin-top:1px}.mute{color:var(--mute)}
+.sound{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:12px;margin-top:auto}
+.play{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--o);cursor:pointer;display:grid;place-items:center}
+.play .tri{width:0;height:0;border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.play.on .tri{width:12px;height:12px;border:0;background:#fff;margin:0}
+.sinfo{flex:1;min-width:0}.sname{font:12px var(--mono)}.mode{color:var(--mute);margin-left:8px}
+.sdesc{font-size:13px;color:#444;margin-top:3px}.bar{height:3px;background:var(--line);border-radius:3px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--o)}
+details{margin-top:10px;font:12px var(--mono)}summary{cursor:pointer;color:var(--mute)}
+table.mini{margin-top:8px;font:12px var(--mono)}table.mini td,table.mini th{padding:6px 10px}
+.once{font:10px var(--mono);background:var(--o);color:#fff;border-radius:4px;padding:1px 5px;margin-left:4px}
+pre{background:var(--ink);color:#eee;border-radius:12px;padding:16px;overflow-x:auto;font:12.5px/1.6 var(--mono)}pre .c{color:#8a8a84}pre .o{color:var(--o)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.faq dt{font:600 15px var(--sans);color:var(--ink);margin-top:14px}.faq{display:block}.faq dd{color:#333;font-size:14px}
+footer{font:12px/1.8 var(--mono);color:var(--mute);padding:40px 0 60px}
+@media(max-width:980px){.wrap{grid-template-columns:1fr}aside{display:none}.grid4{grid-template-columns:repeat(2,1fr)}.presets,.two{grid-template-columns:1fr}h1{font-size:44px}.hero{grid-template-columns:1fr}.hero .device{display:none}.controls{grid-template-columns:1fr}.controls .device{display:none}.top nav a:not(.dl){display:none}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}.top{padding:12px 18px}.wrap{padding:0 18px}h1{font-size:40px}h2{font-size:32px}dl{grid-template-columns:70px 1fr}}
+</style><style>.splay{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.notes{font-size:14px;color:#333;padding-left:18px;max-width:820px}.notes li{margin:6px 0}@media(max-width:980px){.splay{grid-template-columns:1fr}}</style></head><body>
+<div class="top"><a class="logo" href="#"><span class="dot"></span>nola drift · witch house fx</a>
+<nav><a href="#start">quick start</a><a href="#controls">controls</a><a href="#packs">packs</a><a href="#tweak">tweak</a><a href="#help">help</a><a class="dl" href="https://github.com/SammiBabe666/WitchHouseFXforep2350/archive/refs/heads/main.zip">download ↓</a></nav></div>
+<div class="wrap">
+<aside>
+<a class="h" href="#start"><span class="n">01</span>quick start</a>
+<a class="h" href="#controls"><span class="n">02</span>controls</a>
+<a class="h" href="#install"><span class="n">03</span>install</a>
+<a class="h" href="#packs"><span class="n">04</span>the packs</a>
+<a href="#vol-i" style="padding-left:26px">vol. i</a><a href="#vol-ii" style="padding-left:26px">vol. ii</a>
+<a class="h" href="#sounds"><span class="n">05</span>sounds</a>
+<a class="h" href="#tweak"><span class="n">06</span>tweak it</a>
+<a class="h" href="#help"><span class="n">07</span>help</a>
+<a class="h" href="https://sammibabe666.github.io/ep-2350-fx-pack-by-Nola-Drift/" style="margin-top:24px">↗ nola drift fx collection</a>
+<a class="h" href="https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/">↗ medieval fx collection</a>
+</aside>
+<main>
+<div class="hero"><div>
+<div class="eyebrow">guide · witch house fx for the ep–2350 fx‑mic</div>
+<h1>drag your voice<br><em>down below.</em></h1>
+<p class="lead">two witch house packs for your fx‑mic. pitched‑down demons, cavernous ghosts, cursed radio, a cathedral that keeps collapsing after you stop, and a twin that sings with you.</p>
+<div class="stats"><div><b>2</b>packs</div><div><b>8</b>effects</div><div><b>8</b>samples</div><div><b>free</b>forever</div></div>
+<div class="cta"><a class="button primary" href="https://github.com/SammiBabe666/WitchHouseFXforep2350/archive/refs/heads/main.zip">download both packs ↓</a><a class="button" href="https://github.com/SammiBabe666/WitchHouseFXforep2350">view on github</a></div>
+<p class="note">by nola drift · original sounds · unofficial fan project, not made or endorsed by teenage engineering.</p>
+</div><svg viewBox="0 0 220 520" class="device" aria-label="ep-2350 diagram">
+<rect x="70" y="20" width="80" height="150" rx="40" fill="#1b1b1b"/>
+<g stroke="#3a3a3a" stroke-width="2"><line x1="82" y1="40" x2="138" y2="40"/><line x1="82" y1="52" x2="138" y2="52"/><line x1="82" y1="64" x2="138" y2="64"/><line x1="82" y1="76" x2="138" y2="76"/><line x1="82" y1="88" x2="138" y2="88"/><line x1="82" y1="100" x2="138" y2="100"/><line x1="82" y1="112" x2="138" y2="112"/><line x1="82" y1="124" x2="138" y2="124"/><line x1="82" y1="136" x2="138" y2="136"/><line x1="82" y1="148" x2="138" y2="148"/><line x1="82" y1="160" x2="138" y2="160"/></g>
+<rect x="78" y="168" width="64" height="310" rx="10" fill="#d9d9d6"/>
+<rect x="142" y="200" width="18" height="150" rx="6" fill="#1b1b1b"/>
+<circle cx="110" cy="220" r="13" fill="#ff5a1f"/><circle cx="110" cy="262" r="13" fill="#f4f4f1" stroke="#999" stroke-width="1.5"/>
+<circle cx="110" cy="304" r="13" fill="#8c8c88"/>
+<rect x="92" y="430" width="36" height="34" rx="4" fill="#bdbdb9"/>
+<g font-family="var(--mono)" font-size="11" fill="#111">
+<line x1="160" y1="275" x2="190" y2="275" stroke="#111"/><text x="164" y="268">handle</text>
+<line x1="96" y1="220" x2="20" y2="220" stroke="#ff5a1f"/><text x="2" y="212">fx</text>
+<line x1="96" y1="262" x2="20" y2="262" stroke="#111"/><text x="2" y="254">sample</text>
+<line x1="96" y1="304" x2="20" y2="304" stroke="#111"/><text x="2" y="296">play</text>
+<line x1="92" y1="447" x2="20" y2="447" stroke="#111"/><text x="2" y="439">usb-c / lid</text>
+</g></svg></div>
+
+<section id="start"><div class="secnum">01</div><h2>quick start</h2>
+<p class="lead">five files, one minute. no code, no apps.</p>
+<ol class="steps">
+<li><b>download</b> the repo and unzip it. each volume is its own folder.</li>
+<li><b>open the fx‑mic.</b> remove the lower lid, plug in usb‑c and press the handle to power on. a disk called <span class="files">fx-mic</span> appears.</li>
+<li><b>copy</b> <span class="files">config.json</span>, <span class="files">1.wav</span>, <span class="files">2.wav</span>, <span class="files">3.wav</span> and <span class="files">4.wav</span> from <b>one</b> volume folder to the <b>root</b> of the disk.</li>
+<li><b>eject.</b> the mic restarts with the pack loaded. push the handle, shake it, whisper.</li>
+</ol>
+<div class="grid4" style="grid-template-columns:repeat(2,1fr)"><a class="pcard" href="#vol-i"><div class="pglyph">†</div><div class="pnum">vol. i</div>
+<div class="ptitle">witch house</div><div class="proom">chopped & screwed</div>
+<ul><li><span>1</span>dragged demon</li><li><span>2</span>cavernous ghost</li><li><span>3</span>haunted radio</li><li><span>4</span>spectral choir</li></ul></a><a class="pcard" href="#vol-ii"><div class="pglyph">◎</div><div class="pnum">vol. ii</div>
+<div class="ptitle">nola drift · the static oracle</div><div class="proom">occult / industrial</div>
+<ul><li><span>1</span>black sacrament</li><li><span>2</span>cathedral collapse</li><li><span>3</span>flesh transmission</li><li><span>4</span>the hollow twin</li></ul></a></div>
+</section>
+
+<section id="controls"><div class="secnum">02</div><h2>controls</h2>
+<div class="controls"><svg viewBox="0 0 220 520" class="device" aria-label="ep-2350 diagram">
+<rect x="70" y="20" width="80" height="150" rx="40" fill="#1b1b1b"/>
+<g stroke="#3a3a3a" stroke-width="2"><line x1="82" y1="40" x2="138" y2="40"/><line x1="82" y1="52" x2="138" y2="52"/><line x1="82" y1="64" x2="138" y2="64"/><line x1="82" y1="76" x2="138" y2="76"/><line x1="82" y1="88" x2="138" y2="88"/><line x1="82" y1="100" x2="138" y2="100"/><line x1="82" y1="112" x2="138" y2="112"/><line x1="82" y1="124" x2="138" y2="124"/><line x1="82" y1="136" x2="138" y2="136"/><line x1="82" y1="148" x2="138" y2="148"/><line x1="82" y1="160" x2="138" y2="160"/></g>
+<rect x="78" y="168" width="64" height="310" rx="10" fill="#d9d9d6"/>
+<rect x="142" y="200" width="18" height="150" rx="6" fill="#1b1b1b"/>
+<circle cx="110" cy="220" r="13" fill="#ff5a1f"/><circle cx="110" cy="262" r="13" fill="#f4f4f1" stroke="#999" stroke-width="1.5"/>
+<circle cx="110" cy="304" r="13" fill="#8c8c88"/>
+<rect x="92" y="430" width="36" height="34" rx="4" fill="#bdbdb9"/>
+<g font-family="var(--mono)" font-size="11" fill="#111">
+<line x1="160" y1="275" x2="190" y2="275" stroke="#111"/><text x="164" y="268">handle</text>
+<line x1="96" y1="220" x2="20" y2="220" stroke="#ff5a1f"/><text x="2" y="212">fx</text>
+<line x1="96" y1="262" x2="20" y2="262" stroke="#111"/><text x="2" y="254">sample</text>
+<line x1="96" y1="304" x2="20" y2="304" stroke="#111"/><text x="2" y="296">play</text>
+<line x1="92" y1="447" x2="20" y2="447" stroke="#111"/><text x="2" y="439">usb-c / lid</text>
+</g></svg>
+<table>
+<tr><th>control</th><th>what it does</th></tr>
+<tr><td><span class="btn orange"></span><b>orange button</b></td><td>picks the effect. cycles off → 1 → 2 → 3 → 4.</td></tr>
+<tr><td><span class="btn white"></span><b>white button</b></td><td>picks the sample, 1–4.</td></tr>
+<tr><td><span class="btn grey"></span><b>grey button</b></td><td>plays the sample. <b>oneshot</b> plays once · <b>hold</b> plays while held · <b>startstop</b> loops until pressed again.</td></tr>
+<tr><td><b>handle</b></td><td>the expressive control. push it to drag a voice down, swell the feedback, tune the radio, sink the twin.</td></tr>
+<tr><td><b>shake</b></td><td>a burst of chaos: distortion, a feedback surge, a burst of static, a spectral jump.</td></tr>
+<tr><td><b>volume pot</b></td><td>under the lid. the mic is made for a mixer or a k.o.ii; turn it down before headphones.</td></tr>
+</table></div>
+<div class="callout">in vol. i every sample plays dry. in vol. ii, cathedral collapse and flesh transmission pull the samples into the effect.</div>
+</section>
+
+<section id="install"><div class="secnum">03</div><h2>install, switch, recover</h2>
+<div class="two">
+<div><h4>what goes on the disk</h4>
+<pre><span class="c"># root of the fx-mic disk</span>
+config.json
+1.wav
+2.wav
+3.wav
+4.wav</pre>
+<p>files go at the top level, never in a folder. back up what's on the mic first if you want to keep it.</p></div>
+<div><h4>switch packs</h4><p>copy the other volume's five files over and eject.</p>
+<h4>if it freezes</h4><p>connect it to the computer and <b>hold white + grey while it powers on</b>, then copy a valid <span class="files">config.json</span> back.</p>
+<h4>check before copying</h4><pre>python3 tools/validate.py <span class="o">vol-2-nola-drift</span>/config.json</pre></div>
+</div></section>
+
+<section id="packs" style="border-bottom:0;padding-bottom:0"><div class="secnum">04</div><h2>the packs</h2>
+<p class="lead">tap <span class="btn orange" style="margin:0 2px"></span> to hear each sample.</p></section>
+<section class="pack" id="vol-i">
+<div class="phead"><div class="pglyph big">†</div><div><div class="eyebrow">vol. i · chopped & screwed</div><h2>witch house</h2>
+<p class="lead"><i>chopped-and-screwed demons, cavernous ghosts, cursed radio, a metallic choir.</i> The first pack: pitched-down demons, cavernous ghosts, cursed radio and a metallic choir.</p>
+<p class="meta"><a href="https://github.com/SammiBabe666/WitchHouseFXforep2350/tree/main/vol-1-witch-house">open folder ↗</a><span>4 effects · 4 samples · 767 kb</span></p></div></div>
+<h4>at a glance</h4>
+<div class="tablewrap"><table><tr><th>slot</th><th>preset</th><th>at rest</th><th>handle (push)</th><th>shake</th></tr><tr><td class='k'>1</td><td><b>dragged demon</b></td><td>A fourth-down demon voice, gritty and dark</td><td>Pitch drags down to a full octave below</td><td>Distortion burst</td></tr><tr><td class='k'>2</td><td><b>cavernous ghost</b></td><td>Huge reverb into dark echoes</td><td>Echo feedback swells toward near-endless washes</td><td>Reverb floods</td></tr><tr><td class='k'>3</td><td><b>haunted radio</b></td><td>Narrow, crunchy radio voice</td><td>Ring mod sweeps like a radio dial</td><td>Burst of static</td></tr><tr><td class='k'>4</td><td><b>spectral choir</b></td><td>A fifth-up choir with metallic spring shimmer</td><td>Harmony glides from a fifth up to an octave</td><td>Spring splashes</td></tr></table></div>
+<h4>the samples · white button</h4>
+<div class="splay"><div class="sound" style="margin:0">
+<button class="play" data-src="vol-1-witch-house/1.wav" aria-label="play Screwed Whisper"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 1 · <b>screwed whisper</b><span class="mode">oneshot · 4.0 s</span></div>
+<div class="sdesc">A real whisper slowed to 0.7× with an octave-down double and a reverse-reverb swell.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-1-witch-house/2.wav" aria-label="play Anvil"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 2 · <b>anvil</b><span class="mode">oneshot · 3.2 s</span></div>
+<div class="sdesc">A metallic clang with crunch and a dark tail, good for drops.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-1-witch-house/3.wav" aria-label="play Reese Stab"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 3 · <b>reese stab</b><span class="mode">hold · 1.9 s</span></div>
+<div class="sdesc">A detuned C-minor hoover chord that plays only while you hold the grey button, so you can chop it.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-1-witch-house/4.wav" aria-label="play Bell Toll"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 4 · <b>bell toll</b><span class="mode">oneshot · 6.0 s</span></div>
+<div class="sdesc">A high E bell with a slightly wrong minor third.</div><div class="bar"><i></i></div></div></div></div>
+<h4>the presets · orange button</h4>
+<div class="presets"><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>1</div><h3>dragged demon</h3></header>
+<p class="desc">A voice dragged down into a demon: a harmony a fourth below, heavy grit and a dark lowpass, with very little of your dry voice left.</p>
+<div class="chain"><span class="chip">harmony</span><span class="arr">→</span><span class="chip">dist</span><span class="arr">→</span><span class="chip">lowpass</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>A fourth-down demon voice, gritty and dark.</dd>
+<dt>handle</dt><dd>Pitch drags down to a full octave below.<code>harmony pitch 0.75 → 0.5</code></dd>
+<dt>shake</dt><dd>Distortion burst.<code>dist amount 16 → 36</code></dd>
+<dt>lfo</dt><dd class='mute'>none. handle and shake carry the movement.</dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>growled spoken word, villain lines, screwed hooks.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>harmony</td><td>pitch 0.75, dry-level 0.1</td></tr><tr><td class='k'>1</td><td>dist</td><td>amount 16, lowpass-cutoff 0.5, highpass-cutoff 0.05, mix 0.7</td></tr><tr><td class='k'>2</td><td>lowpass</td><td>cutoff 0.45</td></tr><tr><td class='k'>3</td><td>sample</td><td>default</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>2</div><h3>cavernous ghost</h3></header>
+<p class="desc">A long reverb feeding a dark, cross-fed feedback delay. Every word becomes a ghost wandering the cave.</p>
+<div class="chain"><span class="chip">highpass</span><span class="arr">→</span><span class="chip">reverb</span><span class="arr">→</span><span class="chip">delay</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>Huge reverb into dark echoes.</dd>
+<dt>handle</dt><dd>Echo feedback swells toward near-endless washes.<code>delay echo 0.5 → 0.95</code></dd>
+<dt>shake</dt><dd>Reverb floods.<code>reverb wet-level 0.8 → 1</code></dd>
+<dt>lfo</dt><dd class='mute'>none. handle and shake carry the movement.</dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>single words left to ring, ambient intros, transitions. <b>Runs hot:</b> at full handle the feedback reaches 0.95, close to self-oscillation.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>highpass</td><td>cutoff 0.1</td></tr><tr><td class='k'>1</td><td>reverb</td><td>dry-level 0.6, wet-level 0.8, time 0.95</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.5, cross-feed 0.5, balance 0.5</td></tr><tr><td class='k'>3</td><td>sample</td><td>default</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>3</div><h3>haunted radio</h3></header>
+<p class="desc">A narrow radio band with a faint ring mod and crunch. Random dropouts make the signal flicker like a cursed broadcast.</p>
+<div class="chain"><span class="chip">highpass</span><span class="arr">→</span><span class="chip">lowpass</span><span class="arr">→</span><span class="chip">ring</span><span class="arr">→</span><span class="chip">dist</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>Narrow, crunchy radio voice.</dd>
+<dt>handle</dt><dd>Ring mod sweeps like a radio dial.<code>ring frequency 420 → 1920</code></dd>
+<dt>shake</dt><dd>Burst of static.<code>dist mix 0.5 → 1</code></dd>
+<dt>lfo</dt><dd>Random lowpass dropouts.<code>random · speed 2 · lowpass cutoff ±0.15</code></dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>horror interludes, distant announcements, voices from the other side.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>highpass</td><td>cutoff 0.35</td></tr><tr><td class='k'>1</td><td>lowpass</td><td>cutoff 0.55</td></tr><tr><td class='k'>2</td><td>ring</td><td>frequency 420, mix 0.2</td></tr><tr><td class='k'>3</td><td>dist</td><td>amount 12, lowpass-cutoff 0.6, highpass-cutoff 0.3, mix 0.5</td></tr><tr><td class='k'>4</td><td>sample</td><td>default</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>4</div><h3>spectral choir</h3></header>
+<p class="desc">A harmony a fifth above you through a metallic spring and a soft reverb: a cold, glassy choir.</p>
+<div class="chain"><span class="chip">harmony</span><span class="arr">→</span><span class="chip">spring</span><span class="arr">→</span><span class="chip">reverb</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>A fifth-up choir with metallic spring shimmer.</dd>
+<dt>handle</dt><dd>Harmony glides from a fifth up to an octave.<code>harmony pitch 1.5 → 2</code></dd>
+<dt>shake</dt><dd>Spring splashes.<code>spring spring-mix 0.6 → 1</code></dd>
+<dt>lfo</dt><dd class='mute'>none. handle and shake carry the movement.</dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>sung lines, long vowels, hooks.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>harmony</td><td>pitch 1.5, dry-level 0.7</td></tr><tr><td class='k'>1</td><td>spring</td><td>spring-mix 0.6, highpass-cutoff 0.2</td></tr><tr><td class='k'>2</td><td>reverb</td><td>dry-level 0.8, wet-level 0.5, time 0.7</td></tr><tr><td class='k'>3</td><td>sample</td><td>default</td></tr></table></details>
+</article></div>
+<h4>notes</h4><ul class="notes"><li><b>The samples play dry.</b> <span class="files">SAMPLE</span> is the last row of every chain, so the effects don&#x27;t process them. To run them through an effect, move <span class="files">{ &quot;effect&quot;: &quot;SAMPLE&quot; }</span> to the top of that preset&#x27;s <span class="files">list</span> and add 1 to its <span class="files">row</span> numbers.</li><li><b>Cavernous Ghost can run hot.</b> With the handle fully pushed, delay feedback reaches 0.95, close to self-oscillation. If it gets out of hand, lower the handle <span class="files">depth</span> from <span class="files">0.45</span> to <span class="files">0.35</span>.</li></ul>
+</section><section class="pack" id="vol-ii">
+<div class="phead"><div class="pglyph big">◎</div><div><div class="eyebrow">vol. ii · occult / industrial</div><h2>nola drift · the static oracle</h2>
+<p class="lead"><i>abandoned cathedrals, voices through the walls, ancient machines, a twin that sings with you.</i> The first pack introduced the sound. This one opens the door.</p>
+<p class="meta"><a href="https://github.com/SammiBabe666/WitchHouseFXforep2350/tree/main/vol-2-nola-drift">open folder ↗</a><span>4 effects · 4 samples · 788 kb</span></p></div></div>
+<h4>at a glance</h4>
+<div class="tablewrap"><table><tr><th>slot</th><th>preset</th><th>at rest</th><th>handle (push)</th><th>shake</th></tr><tr><td class='k'>1</td><td><b>black sacrament</b></td><td>A slightly wrong voice ~3 semitones under yours</td><td>Under-voice sinks to a full octave down</td><td>Distortion burst</td></tr><tr><td class='k'>2</td><td><b>cathedral collapse</b></td><td>Clear voice in an enormous room</td><td>Your dry voice dissolves until only the wash is left</td><td>Feedback surge, capped so it can&#x27;t run away</td></tr><tr><td class='k'>3</td><td><b>flesh transmission</b></td><td>Voice buzzes and chops with the machine</td><td>Voice turns metallic and inharmonic, like through a bell</td><td>Signal corruption: a distortion burst</td></tr><tr><td class='k'>4</td><td><b>the hollow twin</b></td><td>A twin ~26 cents flat, slowly drifting</td><td>Twin walks up through dissonant intervals to a fifth</td><td>Both voices jump +180 Hz: a sudden spectral swap</td></tr></table></div>
+<h4>the samples · white button</h4>
+<div class="splay"><div class="sound" style="margin:0">
+<button class="play" data-src="vol-2-nola-drift/1.wav" aria-label="play Ritual Breath"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 1 · <b>ritual breath</b><span class="mode">startstop · 5.0 s</span></div>
+<div class="sdesc">Nola&#x27;s own exhale slowed to 0.8×, with a reversed octave-down ghost, through resonators tuned to D–F–A so the air hums a low D-minor drone. Loops seamlessly.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-2-nola-drift/2.wav" aria-label="play Iron Cathedral"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 2 · <b>iron cathedral</b><span class="mode">oneshot · 6.0 s</span></div>
+<div class="sdesc">A deep impact on a massive plate or beam: inharmonic plate modes from 55 Hz, a 38 Hz boom, partials that beat and sag flat, then a long dark room.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-2-nola-drift/3.wav" aria-label="play Void Pulse"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 3 · <b>void pulse</b><span class="mode">oneshot · 0.8 s</span></div>
+<div class="sdesc">A short distorted D bass stab with a fast pitch-drop punch, a sub an octave below and analog-style grit. Short enough to fire repeatedly.</div><div class="bar"><i></i></div></div></div><div class="sound" style="margin:0">
+<button class="play" data-src="vol-2-nola-drift/4.wav" aria-label="play Mourning Bell"><span class="tri"></span></button>
+<div class="sinfo"><div class="sname"><span class="btn white"></span>sample 4 · <b>mourning bell</b><span class="mode">oneshot · 6.5 s</span></div>
+<div class="sdesc">A detuned medieval bell on D4 with a sharp hum and flat tierce and quint. At 2.9 s a distant bell answers about a semitone flat.</div><div class="bar"><i></i></div></div></div></div>
+<h4>the presets · orange button</h4>
+<div class="presets"><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>1</div><h3>black sacrament</h3></header>
+<p class="desc"><i>Almost human, but not entirely.</i> A second voice sits under yours, three semitones down and slightly out of tune, filled out with a low-mid resonance. It sounds like a larger throat speaking with you.</p>
+<div class="chain"><span class="chip">harmony</span><span class="arr">→</span><span class="chip">ssb</span><span class="arr">→</span><span class="chip">equaliser</span><span class="arr">→</span><span class="chip">dist</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>A slightly wrong voice ~3 semitones under yours.</dd>
+<dt>handle</dt><dd>Under-voice sinks to a full octave down.<code>harmony pitch 0.84 → 0.5</code></dd>
+<dt>shake</dt><dd>Distortion burst.<code>dist amount 8 → 34</code></dd>
+<dt>lfo</dt><dd>Slow random drift of the inharmonic shift.<code>random · speed 0.5 · ssb frequency ±12</code></dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>spoken word, slow verses, possession moments. Push the handle at the end of a phrase and the voice sinks out from under you.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>harmony</td><td>pitch 0.84, dry-level 0.35</td></tr><tr><td class='k'>1</td><td>ssb</td><td>frequency -18</td></tr><tr><td class='k'>2</td><td>equaliser</td><td>CUTOFF 0.25, Q 0.6, GAIN 0.35</td></tr><tr><td class='k'>3</td><td>dist</td><td>amount 8, lowpass-cutoff 0.55, highpass-cutoff 0.03, mix 0.45</td></tr><tr><td class='k'>4</td><td>sample</td><td>default</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>2</div><h3>cathedral collapse</h3></header>
+<p class="desc"><i>The room keeps going after you stop.</i> Thin spring reflections, a reverb near its longest time, then a dark, cross-fed delay. Samples go through it too.</p>
+<div class="chain"><span class="chip">sample</span><span class="arr">→</span><span class="chip">spring</span><span class="arr">→</span><span class="chip">reverb</span><span class="arr">→</span><span class="chip">delay</span><span class="arr">→</span><span class="chip">lowpass</span></div>
+<dl>
+<dt>at rest</dt><dd>Clear voice in an enormous room.</dd>
+<dt>handle</dt><dd>Your dry voice dissolves until only the wash is left.<code>reverb dry-level 0.9 → 0.1</code></dd>
+<dt>shake</dt><dd>Feedback surge, capped so it can&#x27;t run away.<code>delay echo 0.5 → 0.85</code></dd>
+<dt>lfo</dt><dd>Very slow sine on the final lowpass: the ruin darkens and opens like weather.<code>sine · speed 0.2 · lowpass cutoff ±0.2</code></dd>
+<dt>samples</dt><dd>go <b>through</b> this effect.</dd>
+<dt>use it for</dt><dd>breakdowns and transitions. Fire Iron Cathedral or Mourning Bell here and they fall into the same space as your voice.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>spring</td><td>spring-mix 0.25, highpass-cutoff 0.3</td></tr><tr><td class='k'>2</td><td>reverb</td><td>dry-level 0.9, wet-level 0.7, time 0.98</td></tr><tr><td class='k'>3</td><td>delay</td><td>time 0.9, lowpass-cutoff 0.35, highpass-cutoff 0.12, wet-level 0.5, dry-level 1, echo 0.5, cross-feed 0.6, balance 0.5</td></tr><tr><td class='k'>4</td><td>lowpass</td><td>cutoff 0.7</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>3</div><h3>flesh transmission</h3></header>
+<p class="desc"><i>A voice pushed through an ancient machine.</i> A 60 Hz ring mod (mains hum) switched on and off by a square LFO, a frequency shifter for metallic shimmer, a resonant EQ honk and distortion. Samples are transmitted too.</p>
+<div class="chain"><span class="chip">sample</span><span class="arr">→</span><span class="chip">ring</span><span class="arr">→</span><span class="chip">ssb</span><span class="arr">→</span><span class="chip">equaliser</span><span class="arr">→</span><span class="chip">dist</span></div>
+<dl>
+<dt>at rest</dt><dd>Voice buzzes and chops with the machine.</dd>
+<dt>handle</dt><dd>Voice turns metallic and inharmonic, like through a bell.<code>ssb frequency 0 → 700</code></dd>
+<dt>shake</dt><dd>Signal corruption: a distortion burst.<code>dist amount 14 → 38</code></dd>
+<dt>lfo</dt><dd>Square wave on the ring mix: the machine&#x27;s duty cycle.<code>square · speed 6 · ring mix ±0.25</code></dd>
+<dt>samples</dt><dd>go <b>through</b> this effect.</dd>
+<dt>use it for</dt><dd>industrial percussion textures. Feed it Void Pulse or hit the mic body; chanting through the walls.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>sample</td><td>default</td></tr><tr><td class='k'>1</td><td>ring</td><td>frequency 60, mix 0.35</td></tr><tr><td class='k'>2</td><td>ssb</td><td>frequency 0</td></tr><tr><td class='k'>3</td><td>equaliser</td><td>CUTOFF 0.5, Q 0.8, GAIN 0.4</td></tr><tr><td class='k'>4</td><td>dist</td><td>amount 14, lowpass-cutoff 0.5, highpass-cutoff 0.25, mix 0.6</td></tr></table></details>
+</article><article class="preset">
+<header><div class="slot"><span class="btn orange"></span>4</div><h3>the hollow twin</h3></header>
+<p class="desc"><i>Someone else is singing with you.</i> A near-unison double drifts slowly against your pitch and sits slightly behind you through a short cross-fed delay. Not a chorus pedal: a doubled voice that is slightly wrong.</p>
+<div class="chain"><span class="chip">harmony</span><span class="arr">→</span><span class="chip">ssb</span><span class="arr">→</span><span class="chip">delay</span><span class="arr">→</span><span class="chip">reverb</span><span class="arr">→</span><span class="chip">sample</span></div>
+<dl>
+<dt>at rest</dt><dd>A twin ~26 cents flat, slowly drifting.</dd>
+<dt>handle</dt><dd>Twin walks up through dissonant intervals to a fifth.<code>harmony pitch 0.985 → 1.5</code></dd>
+<dt>shake</dt><dd>Both voices jump +180 Hz: a sudden spectral swap.<code>ssb frequency 0 → 180</code></dd>
+<dt>lfo</dt><dd>Slow sine on the twin&#x27;s pitch, so it never quite agrees with you.<code>sine · speed 0.4 · harmony pitch ±0.012</code></dd>
+<dt>samples</dt><dd>play dry, untouched by this effect.</dd>
+<dt>use it for</dt><dd>sung hooks, call-and-response, whispering in two voices. Hold the handle partway to park on a dissonant interval.</dd>
+</dl>
+<details><summary>all parameter values</summary><table class="mini"><tr><th>row</th><th>effect</th><th>settings</th></tr><tr><td class='k'>0</td><td>harmony</td><td>pitch 0.985, dry-level 0.8</td></tr><tr><td class='k'>1</td><td>ssb</td><td>frequency 0</td></tr><tr><td class='k'>2</td><td>delay</td><td>time 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.15, wet-level 0.45, dry-level 1, echo 0.2, cross-feed 0.7, balance 0.5</td></tr><tr><td class='k'>3</td><td>reverb</td><td>dry-level 0.9, wet-level 0.35, time 0.6</td></tr><tr><td class='k'>4</td><td>sample</td><td>default</td></tr></table></details>
+</article></div>
+<h4>notes</h4><ul class="notes"><li><b>Where SAMPLE sits.</b> Effects after <span class="files">SAMPLE</span> process it; putting it last plays it dry. Cathedral Collapse and Flesh Transmission put it first, so the samples become part of the effect. Black Sacrament and The Hollow Twin put it last, so Void Pulse stays punchy over a processed voice.</li><li><b>What the hardware can&#x27;t do, and what&#x27;s used instead:</b></li><li><b>Formant shifting:</b> no formant effect, so Black Sacrament combines <span class="files">HARMONY</span> pitch, a resonant <span class="files">EQUALISER</span> peak (a bigger throat) and a small <span class="files">SSB</span> shift.</li><li><b>Chorus:</b> none, so The Hollow Twin uses an LFO on <span class="files">HARMONY</span> pitch plus a short cross-fed <span class="files">DELAY</span>.</li><li><b>Layered reverbs:</b> <span class="files">REVERB</span> is allowed once per chain, so Cathedral Collapse layers <span class="files">SPRING</span> → <span class="files">REVERB</span> → <span class="files">DELAY</span>.</li><li><b>BUS routing and <span class="files">trigger</span></b> appear in the guide but aren&#x27;t fully documented, so they&#x27;re left out to keep the pack stable.</li><li><b>Worth checking by ear:</b> LFO <span class="files">speed</span> has no documented units (values here are 0.2–6.0, in line with the guide&#x27;s examples). EQUALISER units aren&#x27;t documented, so treat its values as starting points. If the shake on Black Sacrament or Flesh Transmission is too loud, lower that shake&#x27;s <span class="files">depth</span>. Whether <span class="files">startstop</span> loops seamlessly on the device is untested; the file itself loops cleanly.</li></ul>
+</section>
+
+<section id="sounds"><div class="secnum">05</div><h2>about the sounds</h2>
+<p class="lead">every sample is original. the breath and whisper are nola drift's own voice; everything else is synthesized from scratch, with no sample‑library material.</p>
+<div class="two"><table><tr><th>format</th><th></th></tr>
+<tr><td><b>audio</b></td><td>mono, 16‑bit, 22.05 khz (vol. i's bell is 32 khz)</td></tr>
+<tr><td><b>key</b></td><td>vol. ii is pitched around d minor so its samples sit together</td></tr>
+<tr><td><b>size</b></td><td>each volume under the ~1 mb limit</td></tr></table>
+<div><h4>use your own</h4><p>wav, mono or stereo, up to 96 khz, all four under about 1 mb. mono 16‑bit 22.05 khz gives about 23 seconds.</p>
+<pre>ffmpeg -i my-sound.m4a -ac 1 -ar 22050 -sample_fmt s16 1.wav</pre>
+<p>name them <span class="files">1.wav</span>–<span class="files">4.wav</span> and set each <span class="files">playmode</span> in config.json. more packs: <a href="https://sammibabe666.github.io/ep-2350-fx-pack-by-Nola-Drift/">nola drift fx collection ↗</a> · <a href="https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/">medieval fx collection ↗</a></p></div></div>
+</section>
+
+<section id="tweak"><div class="secnum">06</div><h2>tweak it</h2>
+<p class="lead">everything lives in <span class="files">config.json</span>. open it in any text editor.</p>
+<div class="two"><div><table><tr><th>key</th><th>meaning</th></tr>
+<tr><td><b>list</b></td><td>the effect chain, top to bottom. names in UPPERCASE.</td></tr>
+<tr><td><b>SAMPLE</b></td><td>where the samples enter. effects after it process them; last = dry. every preset needs one.</td></tr>
+<tr><td><b>handle / shake</b></td><td><code>row</code> (from 0), <code>param</code>, and <code>depth</code> added at full push or on a shake. negative depth turns it down.</td></tr>
+<tr><td><b>lfo</b></td><td>adds <code>shape</code> (sine, square, sawtooth, random), <code>speed</code>, <code>phase</code>.</td></tr>
+<tr><td><b>playmode</b></td><td>oneshot, hold or startstop, per sample.</td></tr></table></div>
+<div><div class="callout">valid json only: double quotes on all text, a comma after every item except the last. a broken file can freeze the mic.</div>
+<p>the validator (python 3, no other packages) catches unknown names, out‑of‑range values, sweeps that leave their range, effects used twice, missing sample rows, runaway delay feedback and oversized samples.</p></div></div>
+<h4>effect reference</h4><table><tr><th>effect</th><th>parameters</th></tr><tr><td><b>delay</b> <span class="once">once</span></td><td>time 0–1.1 · echo (feedback) · cross-feed · wet/dry · lowpass/highpass on the repeats</td></tr><tr><td><b>dist</b></td><td>amount 0–40 · mix</td></tr><tr><td><b>harmony</b> <span class="once">once</span></td><td>pitch 0.5–2.0 (0.5 = octave down, 1.5 = fifth up) · dry-level</td></tr><tr><td><b>lowpass</b></td><td>cutoff 0–1</td></tr><tr><td><b>highpass</b></td><td>cutoff 0–1</td></tr><tr><td><b>reverb</b> <span class="once">once</span></td><td>time · wet/dry · spring-mix · highpass-cutoff</td></tr><tr><td><b>ring</b></td><td>frequency 0–20000 hz · mix</td></tr><tr><td><b>ssb</b> <span class="once">once</span></td><td>frequency −20000–20000 hz. shifts every partial, never in tune</td></tr><tr><td><b>sample</b></td><td>speed 0–4 · pitch ±24 st · level · balance</td></tr><tr><td><b>equaliser</b></td><td>CUTOFF · Q · GAIN (uppercase)</td></tr></table>
+<p class="note"><span class="once">once</span> = may appear only once per chain. ranges from the official ep–2350 guide.</p>
+</section>
+
+<section id="help"><div class="secnum">07</div><h2>help</h2>
+<dl class="faq">
+<dt>the mic freezes or won't start after loading a pack.</dt><dd>connect it and hold white + grey while it starts up, then run the validator on your config.</dd>
+<dt>"not enough disk space" on an empty disk.</dt><dd>reformat the fx‑mic disk as fat.</dd>
+<dt>a shake or handle move is too loud.</dt><dd>lower that block's <span class="files">depth</span> in config.json.</dd>
+<dt>cavernous ghost runs away.</dt><dd>at full handle its delay feedback reaches 0.95, close to self‑oscillation. lower the handle depth from 0.45 to 0.35.</dd>
+<dt>something sounds off.</dt><dd>these haven't been fully tested on hardware, and lfo speed and equaliser units aren't documented, so expect to adjust by ear. <a href="https://github.com/SammiBabe666/WitchHouseFXforep2350/issues">report a preset ↗</a></dd>
+</dl></section>
+
+<footer>nola drift · witch house fx · <a href="https://github.com/SammiBabe666/WitchHouseFXforep2350">github</a> · <a href="https://sammibabe666.github.io/ep-2350-fx-pack-by-Nola-Drift/">nola drift fx collection</a> · <a href="https://sammibabe666.github.io/Ep2350-Medieval-FX-packs-/">medieval fx collection</a><br>
+unofficial fan project. ep–2350 and fx‑mic are products of teenage engineering. this guide is not made, endorsed or supported by them.</footer>
+</main></div>
+<script>
+let cur=null;
+document.querySelectorAll('.play').forEach(b=>{
+  const a=new Audio();a.preload='none';const bar=b.parentElement.querySelector('.bar i');
+  a.addEventListener('timeupdate',()=>{if(a.duration)bar.style.width=(a.currentTime/a.duration*100)+'%'});
+  a.addEventListener('ended',()=>{b.classList.remove('on');bar.style.width='0'});
+  b.addEventListener('click',()=>{
+    if(cur&&cur.a!==a){cur.a.pause();cur.a.currentTime=0;cur.b.classList.remove('on');cur.bar.style.width='0'}
+    if(a.paused){if(!a.src)a.src=b.dataset.src;a.play();b.classList.add('on');cur={a,b,bar}}
+    else{a.pause();a.currentTime=0;b.classList.remove('on');bar.style.width='0'}
+  });
+});
+</script>
+</body></html>
