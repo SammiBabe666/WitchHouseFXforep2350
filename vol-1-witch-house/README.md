@@ -51,8 +51,8 @@ A long reverb feeding a dark, cross-fed feedback delay. Every word becomes a gho
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `HIGHPASS` | cutoff 0.1 |
-| 1 | `REVERB` | dry-level 0.6, wet-level 0.8, time 0.95 |
-| 2 | `DELAY` | time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.5, cross-feed 0.5, balance 0.5 |
+| 1 | `REVERB` | dry-level 0.6, wet-level 0.8, time 0.90 |
+| 2 | `DELAY` | time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.34, cross-feed 0.15, balance 0.5 |
 | 3 | `SAMPLE` | (defaults) |
 
 </details>

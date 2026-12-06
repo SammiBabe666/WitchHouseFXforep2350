@@ -26,11 +26,11 @@
       "comment": "long reverb into dark feedback delay. handle swells feedback toward self-oscillation, shake floods the reverb",
       "list": [
         { "effect": "HIGHPASS", "cutoff": 0.1 },
-        { "effect": "REVERB", "dry-level": 0.6, "wet-level": 0.8, "time": 0.95 },
-        { "effect": "DELAY", "time": 0.8, "lowpass-cutoff": 0.4, "highpass-cutoff": 0.1, "wet-level": 0.6, "dry-level": 1.0, "echo": 0.5, "cross-feed": 0.5, "balance": 0.5 },
+        { "effect": "REVERB", "dry-level": 0.6, "wet-level": 0.8, "time": 0.9 },
+        { "effect": "DELAY", "time": 0.8, "lowpass-cutoff": 0.4, "highpass-cutoff": 0.1, "wet-level": 0.6, "dry-level": 1.0, "echo": 0.34, "cross-feed": 0.15, "balance": 0.5 },
         { "effect": "SAMPLE" }
       ],
-      "handle": { "row": 2, "param": "echo", "depth": 0.45 },
+      "handle": { "row": 2, "param": "echo", "depth": 0.3 },
       "shake": { "row": 1, "param": "wet-level", "depth": 0.2 }
     },
     {

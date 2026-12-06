@@ -29,12 +29,12 @@
       "list": [
         { "effect": "SAMPLE" },
         { "effect": "SPRING", "spring-mix": 0.25, "highpass-cutoff": 0.3 },
-        { "effect": "REVERB", "dry-level": 0.9, "wet-level": 0.7, "time": 0.98 },
-        { "effect": "DELAY", "time": 0.9, "lowpass-cutoff": 0.35, "highpass-cutoff": 0.12, "wet-level": 0.5, "dry-level": 1.0, "echo": 0.5, "cross-feed": 0.6, "balance": 0.5 },
+        { "effect": "REVERB", "dry-level": 0.9, "wet-level": 0.7, "time": 0.9 },
+        { "effect": "DELAY", "time": 0.9, "lowpass-cutoff": 0.35, "highpass-cutoff": 0.12, "wet-level": 0.5, "dry-level": 1.0, "echo": 0.38, "cross-feed": 0.15, "balance": 0.5 },
         { "effect": "LOWPASS", "cutoff": 0.7 }
       ],
       "handle": { "row": 2, "param": "dry-level", "depth": -0.8 },
-      "shake": { "row": 3, "param": "echo", "depth": 0.35 },
+      "shake": { "row": 3, "param": "echo", "depth": 0.26 },
       "lfo": { "row": 4, "param": "cutoff", "depth": 0.2, "shape": "sine", "speed": 0.2, "phase": 0 }
     },
     {
@@ -59,7 +59,7 @@
       "list": [
         { "effect": "HARMONY", "pitch": 0.985, "dry-level": 0.8 },
         { "effect": "SSB", "frequency": 0.0 },
-        { "effect": "DELAY", "time": 0.15, "lowpass-cutoff": 0.6, "highpass-cutoff": 0.15, "wet-level": 0.45, "dry-level": 1.0, "echo": 0.2, "cross-feed": 0.7, "balance": 0.5 },
+        { "effect": "DELAY", "time": 0.15, "lowpass-cutoff": 0.6, "highpass-cutoff": 0.15, "wet-level": 0.45, "dry-level": 1.0, "echo": 0.2, "cross-feed": 0.6, "balance": 0.5 },
         { "effect": "REVERB", "dry-level": 0.9, "wet-level": 0.35, "time": 0.6 },
         { "effect": "SAMPLE" }
       ],
