@@ -54,8 +54,7 @@
       "comment": "fifth-up harmony through spring + soft reverb. handle glides the fifth up to an octave, shake splashes the spring",
       "list": [
         { "effect": "HARMONY", "pitch": 1.5, "dry-level": 0.7 },
-        { "effect": "SPRING", "spring-mix": 0.6, "highpass-cutoff": 0.2 },
-        { "effect": "REVERB", "dry-level": 0.8, "wet-level": 0.5, "time": 0.7 },
+        { "effect": "REVERB", "dry-level": 0.8, "wet-level": 0.5, "time": 0.7, "spring-mix": 0.6, "highpass-cutoff": 0.2 },
         { "effect": "SAMPLE" }
       ],
       "handle": { "row": 0, "param": "pitch", "depth": 0.5 },

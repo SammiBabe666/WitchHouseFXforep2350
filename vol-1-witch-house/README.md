@@ -80,12 +80,12 @@ A narrow radio band with a faint ring mod and crunch. Random dropouts make the s
 </details>
 
 ### Slot 4: Spectral Choir
-`HARMONY → SPRING → REVERB → SAMPLE` (samples play dry)
+`HARMONY → REVERB → SAMPLE` (samples play dry)
 
-A harmony a fifth above you through a metallic spring and a soft reverb: a cold, glassy choir.
+A harmony a fifth above you through a soft reverb with metallic spring: a cold, glassy choir.
 
 - **Handle:** HARMONY pitch goes from 1.5 to 2. Harmony glides from a fifth up to an octave.
-- **Shake:** SPRING spring-mix goes from 0.6 to 1. Spring splashes.
+- **Shake:** REVERB spring-mix goes from 0.6 to 1. Spring splashes.
 - **No LFO.** The handle and shake carry the movement.
 - **Use it for:** sung lines, long vowels, hooks.
 
@@ -94,9 +94,8 @@ A harmony a fifth above you through a metallic spring and a soft reverb: a cold,
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `HARMONY` | pitch 1.5, dry-level 0.7 |
-| 1 | `SPRING` | spring-mix 0.6, highpass-cutoff 0.2 |
-| 2 | `REVERB` | dry-level 0.8, wet-level 0.5, time 0.7 |
-| 3 | `SAMPLE` | (defaults) |
+| 1 | `REVERB` | dry-level 0.8, wet-level 0.5, time 0.7, spring-mix 0.6, highpass-cutoff 0.2 |
+| 2 | `SAMPLE` | (defaults) |
 
 </details>
 
@@ -120,7 +119,7 @@ All four are mono 16-bit, at 22.05 kHz except the bell (32 kHz). The four total 
 ## Notes
 
 - **The samples play dry.** `SAMPLE` is the last row of every chain, so the effects don't process them. To run them through an effect, move `{ "effect": "SAMPLE" }` to the top of that preset's `list` and add 1 to its `row` numbers.
-- **Cavernous Ghost can run hot.** With the handle fully pushed, delay feedback reaches 0.95, close to self-oscillation. If it gets out of hand, lower the handle `depth` from `0.45` to `0.35`.
+- **Feedback is capped.** Every delay in this pack stays at echo ≤ 0.7 and echo + cross-feed ≤ 0.8 even with the handle fully pushed and a shake, so the echoes always fade out.
 
 ## Install
 

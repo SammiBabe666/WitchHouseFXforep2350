@@ -28,14 +28,13 @@
       "comment": "spring reflections into a near-infinite room into a dark, cross-fed delay. handle pulls your dry voice out until only the wash remains, shake = feedback surge, lfo = the room slowly darkening and opening",
       "list": [
         { "effect": "SAMPLE" },
-        { "effect": "SPRING", "spring-mix": 0.25, "highpass-cutoff": 0.3 },
-        { "effect": "REVERB", "dry-level": 0.9, "wet-level": 0.7, "time": 0.9 },
+        { "effect": "REVERB", "dry-level": 0.9, "wet-level": 0.7, "time": 0.9, "spring-mix": 0.25, "highpass-cutoff": 0.3 },
         { "effect": "DELAY", "time": 0.9, "lowpass-cutoff": 0.35, "highpass-cutoff": 0.12, "wet-level": 0.5, "dry-level": 1.0, "echo": 0.38, "cross-feed": 0.15, "balance": 0.5 },
         { "effect": "LOWPASS", "cutoff": 0.7 }
       ],
-      "handle": { "row": 2, "param": "dry-level", "depth": -0.8 },
-      "shake": { "row": 3, "param": "echo", "depth": 0.26 },
-      "lfo": { "row": 4, "param": "cutoff", "depth": 0.2, "shape": "sine", "speed": 0.2, "phase": 0 }
+      "handle": { "row": 1, "param": "dry-level", "depth": -0.8 },
+      "shake": { "row": 2, "param": "echo", "depth": 0.26 },
+      "lfo": { "row": 3, "param": "cutoff", "depth": 0.2, "shape": "sine", "speed": 0.2, "phase": 0 }
     },
     {
       "pos": 2,

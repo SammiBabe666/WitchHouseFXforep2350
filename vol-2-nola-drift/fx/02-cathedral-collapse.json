@@ -7,15 +7,12 @@
       "effect": "SAMPLE"
     },
     {
-      "effect": "SPRING",
-      "spring-mix": 0.25,
-      "highpass-cutoff": 0.3
-    },
-    {
       "effect": "REVERB",
       "dry-level": 0.9,
       "wet-level": 0.7,
-      "time": 0.9
+      "time": 0.9,
+      "spring-mix": 0.25,
+      "highpass-cutoff": 0.3
     },
     {
       "effect": "DELAY",
@@ -34,17 +31,17 @@
     }
   ],
   "handle": {
-    "row": 2,
+    "row": 1,
     "param": "dry-level",
     "depth": -0.8
   },
   "shake": {
-    "row": 3,
+    "row": 2,
     "param": "echo",
     "depth": 0.26
   },
   "lfo": {
-    "row": 4,
+    "row": 3,
     "param": "cutoff",
     "depth": 0.2,
     "shape": "sine",

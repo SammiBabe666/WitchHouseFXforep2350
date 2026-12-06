@@ -38,7 +38,7 @@ Four effects (orange button) and four samples (white button). Install it on its 
 </details>
 
 ### Slot 2: Cathedral Collapse
-`SAMPLE → SPRING → REVERB → DELAY → LOWPASS` (samples go through the effects)
+`SAMPLE → REVERB → DELAY → LOWPASS` (samples go through the effects)
 
 *The room keeps going after you stop.* Thin spring reflections, a reverb near its longest time, then a dark, cross-fed delay. Samples go through it too.
 
@@ -52,10 +52,9 @@ Four effects (orange button) and four samples (white button). Install it on its 
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `SPRING` | spring-mix 0.25, highpass-cutoff 0.3 |
-| 2 | `REVERB` | dry-level 0.9, wet-level 0.7, time 0.90 |
-| 3 | `DELAY` | time 0.9, lowpass-cutoff 0.35, highpass-cutoff 0.12, wet-level 0.5, dry-level 1, echo 0.38, cross-feed 0.15, balance 0.5 |
-| 4 | `LOWPASS` | cutoff 0.7 |
+| 1 | `REVERB` | dry-level 0.9, wet-level 0.7, time 0.90, spring-mix 0.25, highpass-cutoff 0.3 |
+| 2 | `DELAY` | time 0.9, lowpass-cutoff 0.35, highpass-cutoff 0.12, wet-level 0.5, dry-level 1, echo 0.38, cross-feed 0.15, balance 0.5 |
+| 3 | `LOWPASS` | cutoff 0.7 |
 
 </details>
 
@@ -127,7 +126,7 @@ All four are mono, 16-bit, 22.05 kHz, pitched around **D minor** so they sit tog
 **What the hardware can't do, and what's used instead:**
 - **Formant shifting:** no formant effect, so Black Sacrament combines `HARMONY` pitch, a resonant `EQUALISER` peak (a bigger throat) and a small `SSB` shift.
 - **Chorus:** none, so The Hollow Twin uses an LFO on `HARMONY` pitch plus a short cross-fed `DELAY`.
-- **Layered reverbs:** `REVERB` is allowed once per chain, so Cathedral Collapse layers `SPRING` → `REVERB` → `DELAY`.
+- **Layered reverbs:** `REVERB` is allowed once per chain, so Cathedral Collapse puts the spring inside its one `REVERB` (`spring-mix`) and follows it with a `DELAY`. There is no separate `SPRING` effect on the EP-2350.
 - **BUS routing and `trigger`** appear in the guide but aren't fully documented, so they're left out to keep the pack stable.
 
 **Worth checking by ear:** LFO `speed` has no documented units (values here are 0.2–6.0, in line with the guide's examples). EQUALISER units aren't documented, so treat its values as starting points. If the shake on Black Sacrament or Flesh Transmission is too loud, lower that shake's `depth`. Whether `startstop` loops seamlessly on the device is untested; the file itself loops cleanly.
