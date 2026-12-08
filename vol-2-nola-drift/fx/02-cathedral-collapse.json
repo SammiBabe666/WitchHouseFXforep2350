@@ -9,8 +9,8 @@
     {
       "effect": "REVERB",
       "dry-level": 0.9,
-      "wet-level": 0.7,
-      "time": 0.9,
+      "wet-level": 0.6,
+      "time": 0.75,
       "spring-mix": 0.25,
       "highpass-cutoff": 0.3
     },
@@ -21,7 +21,7 @@
       "highpass-cutoff": 0.12,
       "wet-level": 0.5,
       "dry-level": 1.0,
-      "echo": 0.38,
+      "echo": 0.35,
       "cross-feed": 0.15,
       "balance": 0.5
     },
@@ -38,7 +38,7 @@
   "shake": {
     "row": 2,
     "param": "echo",
-    "depth": 0.26
+    "depth": 0.24
   },
   "lfo": {
     "row": 3,

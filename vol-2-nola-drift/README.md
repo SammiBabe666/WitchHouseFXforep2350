@@ -43,7 +43,7 @@ Four effects (orange button) and four samples (white button). Install it on its 
 *The room keeps going after you stop.* Thin spring reflections, a reverb near its longest time, then a dark, cross-fed delay. Samples go through it too.
 
 - **Handle:** REVERB dry-level goes from 0.9 to 0.1. Your dry voice dissolves until only the wash is left.
-- **Shake:** DELAY echo goes from 0.5 to 0.85. Feedback surge, capped so it can't run away.
+- **Shake:** DELAY echo goes from 0.35 to 0.59. Feedback surge, capped so it can't run away.
 - **LFO:** sine (speed 0.2) moves LOWPASS cutoff ±0.2, from 0.5 to 0.9. Very slow sine on the final lowpass: the ruin darkens and opens like weather.
 - **Use it for:** breakdowns and transitions. Fire Iron Cathedral or Mourning Bell here and they fall into the same space as your voice.
 
@@ -52,8 +52,8 @@ Four effects (orange button) and four samples (white button). Install it on its 
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `SAMPLE` | (defaults) |
-| 1 | `REVERB` | dry-level 0.9, wet-level 0.7, time 0.90, spring-mix 0.25, highpass-cutoff 0.3 |
-| 2 | `DELAY` | time 0.9, lowpass-cutoff 0.35, highpass-cutoff 0.12, wet-level 0.5, dry-level 1, echo 0.38, cross-feed 0.15, balance 0.5 |
+| 1 | `REVERB` | dry-level 0.9, wet-level 0.6, time 0.75, spring-mix 0.25, highpass-cutoff 0.3 |
+| 2 | `DELAY` | time 0.75, lowpass-cutoff 0.35, highpass-cutoff 0.12, wet-level 0.5, dry-level 1, echo 0.35, cross-feed 0.15, balance 0.5 |
 | 3 | `LOWPASS` | cutoff 0.7 |
 
 </details>
@@ -96,7 +96,7 @@ Four effects (orange button) and four samples (white button). Install it on its 
 |---|---|---|
 | 0 | `HARMONY` | pitch 0.985, dry-level 0.8 |
 | 1 | `SSB` | frequency 0 |
-| 2 | `DELAY` | time 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.15, wet-level 0.45, dry-level 1, echo 0.2, cross-feed 0.6, balance 0.5 |
+| 2 | `DELAY` | time 0.15, lowpass-cutoff 0.6, highpass-cutoff 0.15, wet-level 0.45, dry-level 1, echo 0.2, cross-feed 0.55, balance 0.5 |
 | 3 | `REVERB` | dry-level 0.9, wet-level 0.35, time 0.6 |
 | 4 | `SAMPLE` | (defaults) |
 

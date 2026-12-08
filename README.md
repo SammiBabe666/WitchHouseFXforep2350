@@ -46,7 +46,7 @@ The mic is made to plug into a mixer or a K.O.II. Turn the volume down before us
 | Pack | Slot | Preset | At rest | Handle (push) | Shake |
 |---|---|---|---|---|---|
 | Vol. I | 1 | Dragged Demon | A fourth-down demon voice, gritty and dark | Pitch drags down to a full octave below | Distortion burst |
-| Vol. I | 2 | Cavernous Ghost | Huge reverb into dark echoes | Echo feedback swells toward near-endless washes | Reverb floods |
+| Vol. I | 2 | Cavernous Ghost | Huge reverb into dark echoes | Echo feedback swells into long, dark washes that always fade | Reverb floods |
 | Vol. I | 3 | Haunted Radio | Narrow, crunchy radio voice | Ring mod sweeps like a radio dial | Burst of static |
 | Vol. I | 4 | Spectral Choir | A fifth-up choir with metallic spring shimmer | Harmony glides from a fifth up to an octave | Spring splashes |
 | Vol. II | 1 | Black Sacrament | A slightly wrong voice ~3 semitones under yours | Under-voice sinks to a full octave down | Distortion burst |

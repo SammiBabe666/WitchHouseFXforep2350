@@ -9,7 +9,7 @@ Four effects (orange button) and four samples (white button). Install it on its 
 | Slot | Preset | At rest | Handle (push) | Shake | LFO |
 |---|---|---|---|---|---|
 | 1 | **Dragged Demon** | A fourth-down demon voice, gritty and dark | Pitch drags down to a full octave below | Distortion burst | — |
-| 2 | **Cavernous Ghost** | Huge reverb into dark echoes | Echo feedback swells toward near-endless washes | Reverb floods | — |
+| 2 | **Cavernous Ghost** | Huge reverb into dark echoes | Echo feedback swells into long, dark washes that always fade | Reverb floods | — |
 | 3 | **Haunted Radio** | Narrow, crunchy radio voice | Ring mod sweeps like a radio dial | Burst of static | Random lowpass dropouts |
 | 4 | **Spectral Choir** | A fifth-up choir with metallic spring shimmer | Harmony glides from a fifth up to an octave | Spring splashes | — |
 
@@ -41,18 +41,18 @@ A voice dragged down into a demon: a harmony a fourth below, heavy grit and a da
 
 A long reverb feeding a dark, cross-fed feedback delay. Every word becomes a ghost wandering the cave.
 
-- **Handle:** DELAY echo goes from 0.5 to 0.95. Echo feedback swells toward near-endless washes.
-- **Shake:** REVERB wet-level goes from 0.8 to 1. Reverb floods.
+- **Handle:** DELAY echo goes from 0.31 to 0.59. Echo feedback swells into long, dark washes that always fade.
+- **Shake:** REVERB wet-level goes from 0.48 to 0.6. Reverb floods.
 - **No LFO.** The handle and shake carry the movement.
-- **Use it for:** single words left to ring, ambient intros, transitions. **Runs hot:** at full handle the feedback reaches 0.95, close to self-oscillation.
+- **Use it for:** single words left to ring, ambient intros, transitions. **Feedback:** at full handle the feedback reaches 0.59: long trails that always fade.
 
 <details><summary>All parameter values</summary>
 
 | Row | Effect | Settings |
 |---|---|---|
 | 0 | `HIGHPASS` | cutoff 0.1 |
-| 1 | `REVERB` | dry-level 0.6, wet-level 0.8, time 0.90 |
-| 2 | `DELAY` | time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.34, cross-feed 0.15, balance 0.5 |
+| 1 | `REVERB` | dry-level 0.6, wet-level 0.48, time 0.75 |
+| 2 | `DELAY` | time 0.8, lowpass-cutoff 0.4, highpass-cutoff 0.1, wet-level 0.6, dry-level 1, echo 0.31, cross-feed 0.15, balance 0.5 |
 | 3 | `SAMPLE` | (defaults) |
 
 </details>
@@ -119,7 +119,7 @@ All four are mono 16-bit, at 22.05 kHz except the bell (32 kHz). The four total 
 ## Notes
 
 - **The samples play dry.** `SAMPLE` is the last row of every chain, so the effects don't process them. To run them through an effect, move `{ "effect": "SAMPLE" }` to the top of that preset's `list` and add 1 to its `row` numbers.
-- **Feedback is capped.** Every delay in this pack stays at echo ≤ 0.7 and echo + cross-feed ≤ 0.8 even with the handle fully pushed and a shake, so the echoes always fade out.
+- **Feedback is capped.** Every delay in this pack stays at echo ≤ 0.6 and echo + cross-feed ≤ 0.75, and every reverb at time ≤ 0.75 and wet ≤ 0.6, even with the handle fully pushed and a shake, so the echoes and tails always fade out.
 
 ## Install
 

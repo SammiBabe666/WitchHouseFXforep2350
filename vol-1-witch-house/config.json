@@ -1,10 +1,26 @@
 {
   "name": "witch house",
   "samples": [
-    { "file": "1.wav", "playmode": "oneshot", "pos": 0 },
-    { "file": "2.wav", "playmode": "oneshot", "pos": 1 },
-    { "file": "3.wav", "playmode": "hold", "pos": 2 },
-    { "file": "4.wav", "playmode": "oneshot", "pos": 3 }
+    {
+      "file": "1.wav",
+      "playmode": "oneshot",
+      "pos": 0
+    },
+    {
+      "file": "2.wav",
+      "playmode": "oneshot",
+      "pos": 1
+    },
+    {
+      "file": "3.wav",
+      "playmode": "hold",
+      "pos": 2
+    },
+    {
+      "file": "4.wav",
+      "playmode": "oneshot",
+      "pos": 3
+    }
   ],
   "presets": [
     {
@@ -12,53 +28,158 @@
       "name": "dragged demon",
       "comment": "octave-down harmony + grit + dark lowpass. handle drags pitch further down, shake = distortion burst",
       "list": [
-        { "effect": "HARMONY", "pitch": 0.75, "dry-level": 0.1 },
-        { "effect": "DIST", "amount": 16.0, "lowpass-cutoff": 0.5, "highpass-cutoff": 0.05, "mix": 0.7 },
-        { "effect": "LOWPASS", "cutoff": 0.45 },
-        { "effect": "SAMPLE" }
+        {
+          "effect": "HARMONY",
+          "pitch": 0.75,
+          "dry-level": 0.1
+        },
+        {
+          "effect": "DIST",
+          "amount": 16.0,
+          "lowpass-cutoff": 0.5,
+          "highpass-cutoff": 0.05,
+          "mix": 0.7
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.45
+        },
+        {
+          "effect": "SAMPLE"
+        }
       ],
-      "handle": { "row": 0, "param": "pitch", "depth": -0.25 },
-      "shake": { "row": 1, "param": "amount", "depth": 20.0 }
+      "handle": {
+        "row": 0,
+        "param": "pitch",
+        "depth": -0.25
+      },
+      "shake": {
+        "row": 1,
+        "param": "amount",
+        "depth": 20.0
+      }
     },
     {
       "pos": 1,
       "name": "cavernous ghost",
-      "comment": "long reverb into dark feedback delay. handle swells feedback toward self-oscillation, shake floods the reverb",
+      "comment": "long reverb into dark feedback delay. handle swells the echo feedback into long dark trails, shake floods the reverb",
       "list": [
-        { "effect": "HIGHPASS", "cutoff": 0.1 },
-        { "effect": "REVERB", "dry-level": 0.6, "wet-level": 0.8, "time": 0.9 },
-        { "effect": "DELAY", "time": 0.8, "lowpass-cutoff": 0.4, "highpass-cutoff": 0.1, "wet-level": 0.6, "dry-level": 1.0, "echo": 0.34, "cross-feed": 0.15, "balance": 0.5 },
-        { "effect": "SAMPLE" }
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.1
+        },
+        {
+          "effect": "REVERB",
+          "dry-level": 0.6,
+          "wet-level": 0.48,
+          "time": 0.75
+        },
+        {
+          "effect": "DELAY",
+          "time": 0.8,
+          "lowpass-cutoff": 0.4,
+          "highpass-cutoff": 0.1,
+          "wet-level": 0.6,
+          "dry-level": 1.0,
+          "echo": 0.31,
+          "cross-feed": 0.15,
+          "balance": 0.5
+        },
+        {
+          "effect": "SAMPLE"
+        }
       ],
-      "handle": { "row": 2, "param": "echo", "depth": 0.3 },
-      "shake": { "row": 1, "param": "wet-level", "depth": 0.2 }
+      "handle": {
+        "row": 2,
+        "param": "echo",
+        "depth": 0.28
+      },
+      "shake": {
+        "row": 1,
+        "param": "wet-level",
+        "depth": 0.12
+      }
     },
     {
       "pos": 2,
       "name": "haunted radio",
       "comment": "narrow band + faint ring mod + crunch. handle tunes the ring like a radio dial, random lfo = signal dropouts, shake = static burst",
       "list": [
-        { "effect": "HIGHPASS", "cutoff": 0.35 },
-        { "effect": "LOWPASS", "cutoff": 0.55 },
-        { "effect": "RING", "frequency": 420.0, "mix": 0.2 },
-        { "effect": "DIST", "amount": 12.0, "lowpass-cutoff": 0.6, "highpass-cutoff": 0.3, "mix": 0.5 },
-        { "effect": "SAMPLE" }
+        {
+          "effect": "HIGHPASS",
+          "cutoff": 0.35
+        },
+        {
+          "effect": "LOWPASS",
+          "cutoff": 0.55
+        },
+        {
+          "effect": "RING",
+          "frequency": 420.0,
+          "mix": 0.2
+        },
+        {
+          "effect": "DIST",
+          "amount": 12.0,
+          "lowpass-cutoff": 0.6,
+          "highpass-cutoff": 0.3,
+          "mix": 0.5
+        },
+        {
+          "effect": "SAMPLE"
+        }
       ],
-      "handle": { "row": 2, "param": "frequency", "depth": 1500.0 },
-      "shake": { "row": 3, "param": "mix", "depth": 0.5 },
-      "lfo": { "row": 1, "param": "cutoff", "depth": 0.15, "shape": "random", "speed": 2.0, "phase": 0 }
+      "handle": {
+        "row": 2,
+        "param": "frequency",
+        "depth": 1500.0
+      },
+      "shake": {
+        "row": 3,
+        "param": "mix",
+        "depth": 0.5
+      },
+      "lfo": {
+        "row": 1,
+        "param": "cutoff",
+        "depth": 0.15,
+        "shape": "random",
+        "speed": 2.0,
+        "phase": 0
+      }
     },
     {
       "pos": 3,
       "name": "spectral choir",
       "comment": "fifth-up harmony through spring + soft reverb. handle glides the fifth up to an octave, shake splashes the spring",
       "list": [
-        { "effect": "HARMONY", "pitch": 1.5, "dry-level": 0.7 },
-        { "effect": "REVERB", "dry-level": 0.8, "wet-level": 0.5, "time": 0.7, "spring-mix": 0.6, "highpass-cutoff": 0.2 },
-        { "effect": "SAMPLE" }
+        {
+          "effect": "HARMONY",
+          "pitch": 1.5,
+          "dry-level": 0.7
+        },
+        {
+          "effect": "REVERB",
+          "dry-level": 0.8,
+          "wet-level": 0.5,
+          "time": 0.7,
+          "spring-mix": 0.6,
+          "highpass-cutoff": 0.2
+        },
+        {
+          "effect": "SAMPLE"
+        }
       ],
-      "handle": { "row": 0, "param": "pitch", "depth": 0.5 },
-      "shake": { "row": 1, "param": "spring-mix", "depth": 0.4 }
+      "handle": {
+        "row": 0,
+        "param": "pitch",
+        "depth": 0.5
+      },
+      "shake": {
+        "row": 1,
+        "param": "spring-mix",
+        "depth": 0.4
+      }
     }
   ]
 }
