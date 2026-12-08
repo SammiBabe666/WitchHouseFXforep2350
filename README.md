@@ -6,7 +6,7 @@ A set of original witch house FX and sample packs for the handheld microphone fr
 
 | Pack | Vibe | Effects (orange button 1–4) | Samples (white button 1–4) | Size |
 |---|---|---|---|---|
-| [**Vol. I: Witch House**](vol-1-witch-house/) | Chopped-and-screwed demons, cavernous ghosts, cursed radio, a metallic choir | Dragged Demon · Cavernous Ghost · Haunted Radio · Spectral Choir | Screwed Whisper · Anvil · Reese Stab · Bell Toll | 767 KB |
+| [**Vol. I: Witch House**](vol-1-witch-house/) | Chopped-and-screwed demons, cavernous ghosts, cursed radio, a haunted choir | Dragged Demon · Cavernous Ghost · Haunted Radio · Spectral Choir | Screwed Whisper · Anvil · Reese Stab · Bell Toll | 767 KB |
 | [**Vol. II: Nola Drift, *The Static Oracle***](vol-2-nola-drift/) | Abandoned cathedrals, voices through the walls, ancient machines, a twin that sings with you | Black Sacrament · Cathedral Collapse · Flesh Transmission · The Hollow Twin | Ritual Breath · Iron Cathedral · Void Pulse · Mourning Bell | 788 KB |
 
 Each pack is a complete, independent set. Install one at a time. Each pack folder's README explains every preset with its exact values.
@@ -48,7 +48,7 @@ The mic is made to plug into a mixer or a K.O.II. Turn the volume down before us
 | Vol. I | 1 | Dragged Demon | A fourth-down demon voice, gritty and dark | Pitch drags down to a full octave below | Distortion burst |
 | Vol. I | 2 | Cavernous Ghost | Huge reverb into dark echoes | Echo feedback swells into long, dark washes that always fade | Reverb floods |
 | Vol. I | 3 | Haunted Radio | Narrow, crunchy radio voice | Ring mod sweeps like a radio dial | Burst of static |
-| Vol. I | 4 | Spectral Choir | A fifth-up choir with metallic spring shimmer | Harmony glides from a fifth up to an octave | Spring splashes |
+| Vol. I | 4 | Spectral Choir | A fifth-down ghost choir under your voice, dark and drowned in reverb | The choir sinks to a full octave below you | Reverb floods |
 | Vol. II | 1 | Black Sacrament | A slightly wrong voice ~3 semitones under yours | Under-voice sinks to a full octave down | Distortion burst |
 | Vol. II | 2 | Cathedral Collapse | Clear voice in an enormous room | Your dry voice dissolves until only the wash is left | Feedback surge, capped so it can't run away |
 | Vol. II | 3 | Flesh Transmission | Voice buzzes and chops with the machine | Voice turns metallic and inharmonic, like through a bell | Signal corruption: a distortion burst |

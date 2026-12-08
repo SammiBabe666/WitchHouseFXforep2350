@@ -1,6 +1,6 @@
 # Vol. I: Witch House
 
-*Chopped-and-screwed demons, cavernous ghosts, cursed radio, a metallic choir.* The first pack: pitched-down demons, cavernous ghosts, cursed radio and a metallic choir.
+*Chopped-and-screwed demons, cavernous ghosts, cursed radio, a haunted choir.* The first pack: pitched-down demons, cavernous ghosts, cursed radio and a haunted choir.
 
 Four effects (orange button) and four samples (white button). Install it on its own; see the [main README](../README.md#install-a-pack).
 
@@ -11,7 +11,7 @@ Four effects (orange button) and four samples (white button). Install it on its 
 | 1 | **Dragged Demon** | A fourth-down demon voice, gritty and dark | Pitch drags down to a full octave below | Distortion burst | — |
 | 2 | **Cavernous Ghost** | Huge reverb into dark echoes | Echo feedback swells into long, dark washes that always fade | Reverb floods | — |
 | 3 | **Haunted Radio** | Narrow, crunchy radio voice | Ring mod sweeps like a radio dial | Burst of static | Random lowpass dropouts |
-| 4 | **Spectral Choir** | A fifth-up choir with metallic spring shimmer | Harmony glides from a fifth up to an octave | Spring splashes | — |
+| 4 | **Spectral Choir** | A fifth-down ghost choir under your voice, dark and drowned in reverb | The choir sinks to a full octave below you | Reverb floods | — |
 
 ## Presets
 
@@ -80,22 +80,23 @@ A narrow radio band with a faint ring mod and crunch. Random dropouts make the s
 </details>
 
 ### Slot 4: Spectral Choir
-`HARMONY → REVERB → SAMPLE` (samples play dry)
+`HARMONY → LOWPASS → REVERB → SAMPLE` (samples play dry)
 
-A harmony a fifth above you through a soft reverb with metallic spring: a cold, glassy choir.
+A second voice a fifth below yours, darkened by a lowpass and drowned in a long reverb: a low, hollow ghost choir that sings under you instead of squeaking over you.
 
-- **Handle:** HARMONY pitch goes from 1.5 to 2. Harmony glides from a fifth up to an octave.
-- **Shake:** REVERB spring-mix goes from 0.6 to 1. Spring splashes.
-- **No LFO.** The handle and shake carry the movement.
+- **Handle:** HARMONY pitch goes from 0.667 to 0.5. The choir sinks to a full octave below you.
+- **Shake:** REVERB wet-level goes from 0.45 to 0.6. Reverb floods.
+- **LFO:** slow sine on the LOWPASS cutoff (±0.12, speed 0.3), so the choir breathes in and out of the dark.
 - **Use it for:** sung lines, long vowels, hooks.
 
 <details><summary>All parameter values</summary>
 
 | Row | Effect | Settings |
 |---|---|---|
-| 0 | `HARMONY` | pitch 1.5, dry-level 0.7 |
-| 1 | `REVERB` | dry-level 0.8, wet-level 0.5, time 0.7, spring-mix 0.6, highpass-cutoff 0.2 |
-| 2 | `SAMPLE` | (defaults) |
+| 0 | `HARMONY` | pitch 0.667, dry-level 0.75 |
+| 1 | `LOWPASS` | cutoff 0.5 |
+| 2 | `REVERB` | dry-level 0.8, wet-level 0.45, time 0.75 |
+| 3 | `SAMPLE` | (defaults) |
 
 </details>
 

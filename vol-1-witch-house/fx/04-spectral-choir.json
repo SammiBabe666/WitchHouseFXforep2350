@@ -1,20 +1,22 @@
 {
   "pos": 3,
   "name": "spectral choir",
-  "comment": "fifth-up harmony through spring + soft reverb. handle glides the fifth up to an octave, shake splashes the spring",
+  "comment": "a fifth-down ghost choir under your voice, darkened and drowned in a long reverb. handle sinks the choir to an octave below, shake floods the reverb, slow sine lfo makes it breathe",
   "list": [
     {
       "effect": "HARMONY",
-      "pitch": 1.5,
-      "dry-level": 0.7
+      "pitch": 0.667,
+      "dry-level": 0.75
+    },
+    {
+      "effect": "LOWPASS",
+      "cutoff": 0.5
     },
     {
       "effect": "REVERB",
       "dry-level": 0.8,
-      "wet-level": 0.5,
-      "time": 0.7,
-      "spring-mix": 0.6,
-      "highpass-cutoff": 0.2
+      "wet-level": 0.45,
+      "time": 0.75
     },
     {
       "effect": "SAMPLE"
@@ -23,11 +25,19 @@
   "handle": {
     "row": 0,
     "param": "pitch",
-    "depth": 0.5
+    "depth": -0.167
   },
   "shake": {
+    "row": 2,
+    "param": "wet-level",
+    "depth": 0.15
+  },
+  "lfo": {
     "row": 1,
-    "param": "spring-mix",
-    "depth": 0.4
+    "param": "cutoff",
+    "depth": 0.12,
+    "shape": "sine",
+    "speed": 0.3,
+    "phase": 0
   }
 }
