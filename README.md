@@ -136,3 +136,7 @@ python3 tools/validate.py vol-2-nola-drift/config.json
 Sound design by **Nola Drift**. Every sample is original: the breath and whisper samples are Nola's own voice, and everything else is synthesized from scratch, with no sample-library material. Effect parameters follow the official [EP-2350 guide](https://teenage.engineering/guides/ep-2350).
 
 EP-2350 is made by Teenage Engineering. This is an unofficial fan project.
+
+## Compliance
+
+Self-audited for intellectual property, licensing and trademark issues on 14 December 2026: see [COMPLIANCE_AUDIT.md](COMPLIANCE_AUDIT.md).
